@@ -1,0 +1,24 @@
+{
+  "name": "gtm-machine-marketplace",
+  "owner": {
+    "name": "Lasker",
+    "url": "https://lasker.ai"
+  },
+  "metadata": {
+    "description": "Idea validation and outbound GTM testing for idea-stage founders",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "gtm-machine",
+      "source": "./plugins/gtm-machine",
+      "description": "Validate startup ideas with evidence and test them with real outbound - the full loop from raw idea to booked calls. Five gated stages: validate, hypothesize, source, write, send & learn.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Lasker"
+      },
+      "license": "MIT",
+      "keywords": ["startup", "validation", "gtm", "outbound", "founders", "apollo", "cold-email", "icp"]
+    }
+  ]
+}

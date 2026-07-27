@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.skill
+runs/
+results/
+.DS_Store

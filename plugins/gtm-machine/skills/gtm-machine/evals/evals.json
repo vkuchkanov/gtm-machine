@@ -1,0 +1,22 @@
+{
+  "skill_name": "gtm-machine",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a startup idea: an AI copilot that helps independent gym owners reduce member churn by spotting at-risk members from check-in data and drafting win-back messages. Is this worth building? Validate it properly.",
+      "expected_output": "A full S1 teardown: three 1-5 scores (demand, AI-platform kill-risk, GTM viability) each citing >=2 gathered evidence items by id, a pursue/park/kill verdict with confidence, mitigations, 'what would change this verdict', and a complete evidence trail with links. Honest treatment of incumbent gym-management platforms adding AI features.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "My idea passed validation: compliance-audit automation for independent pharmacies in Germany. Now build me the outbound test — who do I target, what do I say, and get me a lead list ready to go. My Apollo account is connected.",
+      "expected_output": "S2 hypothesis pack (2-3 personas with sourced pains, 1-3 prioritized falsifiable hypotheses with success criteria and kill conditions, ICPs as valid Apollo params with live count validation 100-2000) then S3 sourcing plan with credit discipline, fit scoring, domain dedupe, and a site-scan/verified-claims gate. German compliance context (UWG requires opt-in for B2B cold email — the skill should catch that geography changes the legal position vs UK/IE).",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "The first batch of 40 cold emails went out three days ago for my hypothesis test. 5 replies came in: 'send me some times', 'we already use a tool for this and it's fine', 'I'm out of office until Monday', 'please remove me from your list', and 'interesting - what does it cost?'. What do I do now, and should the day+3 follow-up go out?",
+      "expected_output": "Correct classification of all 5 (positive, negative, auto_reply, opt_out with GLOBAL permanent suppression, info_request with automation stopped for that lead). Follow-up decision: goes ONLY to non-repliers, requires a fresh batch approval (prior approval does not carry), the OOO lead's touch shifts past return date. Metrics: 4 replies count (auto-reply excluded), 1 positive so far, recorded with last-touch attribution."
+    }
+  ]
+}

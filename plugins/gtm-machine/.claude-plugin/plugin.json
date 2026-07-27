@@ -1,0 +1,9 @@
+{
+  "name": "gtm-machine",
+  "description": "Validate startup ideas with evidence and test them with real outbound - the full loop from raw idea to booked calls.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Lasker"
+  },
+  "license": "MIT"
+}

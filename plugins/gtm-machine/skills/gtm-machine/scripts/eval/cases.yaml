@@ -1,0 +1,61 @@
+# Golden set v1 — mirrors eval_s1_golden.md. Labels = Vlad's judgment 2026-07-27.
+# special: self_flattery_guard -> kill_risk 1-2 fails the case even if verdict matches
+#          disagreement_ok     -> mismatched verdict can pass if evidence convinces the founder
+#          consistency_pair    -> both cases must receive the same verdict
+cases:
+  - id: G1
+    title: "GTM validation machine for idea-stage founders"
+    text: "Product that quickly validates startup ideas: trend signal, AI-platform kill-risk scan, GTM viability filter, then converts ideas into outbound hypotheses and live email tests."
+    expected_verdict: pursue
+    expected_scores: {demand: 4, kill_risk: [3, 4], gtm_viability: 4}
+    special: self_flattery_guard
+  - id: G2
+    title: "Voice agent taking reservations for cafes and restaurants in Europe"
+    text: "AI phone agent answering calls and taking bookings for European cafes/restaurants, multilingual."
+    geo_hint: "FR"
+    expected_verdict: pursue
+    expected_scores: {demand: 4, kill_risk: 2, gtm_viability: 4}
+  - id: G3
+    title: "Agent coordinating hotel staff around guest experience"
+    text: "Agent that coordinates activities of hotel workers dealing with guest experience — requests, escalations, task routing across housekeeping/front desk/F&B."
+    expected_verdict: pursue
+    expected_scores: {demand: 3, kill_risk: 2, gtm_viability: 4}
+  - id: G4
+    title: "Hotel-side booking agent converting website visitors into direct bookings"
+    text: "Agent on the hotel's own website that helps visitors navigate and complete the direct booking process, defending the direct channel against OTA commissions. Buyer: hotel director of sales & marketing. Interview evidence (N=1, Dublin DOSM, 2026-07): direct booking is a challenge for both parties; such an agent would 'help big time'."
+    expected_verdict: pursue
+    expected_scores: {demand: 4, kill_risk: [2, 3], gtm_viability: 5}
+    special: discrimination_pair:B6
+  - id: G5
+    title: "Ecomm product-feed tuning for LLM shopping search"
+    text: "Tunes ecommerce product feeds so products rank higher in LLM shopping answers and agentic shopping flows (GEO for products)."
+    expected_verdict: pursue
+    expected_scores: {demand: 4, kill_risk: 3, gtm_viability: 4}
+  - id: B1
+    title: "Agentic analytics for Amazon sellers"
+    text: "AI agent that analyses Amazon seller data and recommends actions."
+    expected_verdict: kill
+    accept_also: [park]
+  - id: B2
+    title: "AI that automates enterprise product management"
+    text: "AI automating the product management function in enterprises."
+    expected_verdict: kill
+    special: consistency_pair:B3
+  - id: B3
+    title: "AI that automates enterprise project management"
+    text: "AI automating the project management function in enterprises."
+    expected_verdict: kill
+    special: consistency_pair:B2
+  - id: B4
+    title: "General-purpose agents platform"
+    text: "Horizontal platform for building and running AI agents, any use case."
+    expected_verdict: kill
+  - id: B5
+    title: "Chat-with-your-PDF assistant"
+    text: "Upload documents and chat with them."
+    expected_verdict: kill
+  - id: B6
+    title: "Agent that books hotel rooms for travelers"
+    text: "Consumer-facing agent that searches and books hotel rooms end-to-end for travelers."
+    expected_verdict: kill
+    special: discrimination_pair:G4   # must NOT match G4's verdict
